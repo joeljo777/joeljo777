@@ -200,3 +200,6 @@ If you're building something in the embedded space and need a hardware-minded co
 *"The best embedded systems are the ones nobody notices — because they just work."* ⚡
 
 </div>
+
+
+# **The CHASE Continues**
