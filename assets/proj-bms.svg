@@ -1,56 +1,56 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="150" viewBox="0 0 420 150" role="img" aria-label="Intelligent BMS Block Diagram">
-  <rect width="420" height="150" rx="8" fill="#040804"/>
-  <rect x="1" y="1" width="418" height="148" rx="7" fill="none" stroke="#1a8f3a" stroke-width="1.5"/>
+  <rect width="420" height="150" rx="8" fill="#1a1b27"/>
+  <rect x="1" y="1" width="418" height="148" rx="7" fill="none" stroke="#292e42" stroke-width="1.5"/>
 
   <!-- Top row: Power & Protection Path -->
-  <rect x="12" y="14" width="90" height="44" rx="5" fill="#081408" stroke="#1a8f3a" stroke-width="1.2"/>
-  <text x="57" y="33" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="10" font-weight="bold" fill="#ffb000">4S1P LiFePO4</text>
-  <text x="57" y="47" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="8.5" fill="#c8ffd4">NTC · Shunt</text>
+  <rect x="12" y="14" width="90" height="44" rx="5" fill="#1f2335" stroke="#3b4261" stroke-width="1.2"/>
+  <text x="57" y="33" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="10" font-weight="bold" fill="#ff9e64">4S1P LiFePO4</text>
+  <text x="57" y="47" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#c0caf5">NTC · Shunt</text>
 
-  <line x1="102" y1="36" x2="118" y2="36" stroke="#33ff66" stroke-width="1.5"/>
-  <polygon points="118,33 124,36 118,39" fill="#33ff66"/>
+  <line x1="102" y1="36" x2="118" y2="36" stroke="#00D4FF" stroke-width="1.5"/>
+  <polygon points="118,33 124,36 118,39" fill="#00D4FF"/>
 
-  <rect x="124" y="14" width="84" height="44" rx="5" fill="#081408" stroke="#1a8f3a" stroke-width="1.2"/>
-  <text x="166" y="33" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="10" font-weight="bold" fill="#33ff66">BQ76920</text>
-  <text x="166" y="47" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="8.5" fill="#c8ffd4">AFE · INA226</text>
+  <rect x="124" y="14" width="84" height="44" rx="5" fill="#1f2335" stroke="#3b4261" stroke-width="1.2"/>
+  <text x="166" y="33" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="10" font-weight="bold" fill="#00D4FF">BQ76920</text>
+  <text x="166" y="47" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#c0caf5">AFE · INA226</text>
 
-  <line x1="208" y1="36" x2="224" y2="36" stroke="#33ff66" stroke-width="1.5"/>
-  <polygon points="224,33 230,36 224,39" fill="#33ff66"/>
+  <line x1="208" y1="36" x2="224" y2="36" stroke="#00D4FF" stroke-width="1.5"/>
+  <polygon points="224,33 230,36 224,39" fill="#00D4FF"/>
 
-  <rect x="230" y="14" width="92" height="44" rx="5" fill="#0c1f0c" stroke="#33ff66" stroke-width="1.5"/>
-  <text x="276" y="32" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="10" font-weight="bold" fill="#33ff66">STM32 G474</text>
-  <text x="276" y="46" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="8" fill="#c8ffd4">SOC · Faults</text>
+  <rect x="230" y="14" width="92" height="44" rx="5" fill="#03234B" stroke="#00D4FF" stroke-width="1.5"/>
+  <text x="276" y="32" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="10" font-weight="bold" fill="#00D4FF">STM32 G474</text>
+  <text x="276" y="46" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8" fill="#c0caf5">SOC · Faults</text>
 
-  <line x1="322" y1="36" x2="338" y2="36" stroke="#ffb000" stroke-width="1.5"/>
-  <polygon points="338,33 344,36 338,39" fill="#ffb000"/>
+  <line x1="322" y1="36" x2="338" y2="36" stroke="#E7352C" stroke-width="1.5"/>
+  <polygon points="338,33 344,36 338,39" fill="#E7352C"/>
 
-  <rect x="344" y="14" width="64" height="44" rx="5" fill="#181204" stroke="#ffb000" stroke-width="1.2"/>
-  <text x="376" y="33" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="9.5" font-weight="bold" fill="#ffb000">MOSFET</text>
-  <text x="376" y="47" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="8" fill="#c8ffd4">Protect</text>
+  <rect x="344" y="14" width="64" height="44" rx="5" fill="#2a161b" stroke="#E7352C" stroke-width="1.2"/>
+  <text x="376" y="33" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="9.5" font-weight="bold" fill="#ff7a93">MOSFET</text>
+  <text x="376" y="47" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8" fill="#c0caf5">Protect</text>
 
   <!-- Vertical CAN link from STM32 to ESP32 -->
-  <line x1="276" y1="58" x2="276" y2="86" stroke="#33ff66" stroke-width="1.5"/>
-  <polygon points="273,84 276,90 279,84" fill="#33ff66"/>
-  <polygon points="273,64 276,58 279,64" fill="#33ff66"/>
-  <text x="283" y="77" font-family="'Courier New', Consolas, monospace" font-size="8.5" fill="#ffb000">CAN (SN65HVD230)</text>
+  <line x1="276" y1="58" x2="276" y2="86" stroke="#00D4FF" stroke-width="1.5"/>
+  <polygon points="273,84 276,90 279,84" fill="#00D4FF"/>
+  <polygon points="273,64 276,58 279,64" fill="#00D4FF"/>
+  <text x="283" y="77" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#ff9e64">CAN (SN65HVD230)</text>
 
   <!-- Bottom row: Telemetry & ML Loop -->
-  <rect x="12" y="90" width="96" height="44" rx="5" fill="#081408" stroke="#1a8f3a" stroke-width="1.2"/>
-  <text x="60" y="109" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="10" font-weight="bold" fill="#ffb000">SSD1306</text>
-  <text x="60" y="123" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="8.5" fill="#c8ffd4">Live OLED</text>
+  <rect x="12" y="90" width="96" height="44" rx="5" fill="#1f2335" stroke="#3b4261" stroke-width="1.2"/>
+  <text x="60" y="109" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="10" font-weight="bold" fill="#ff9e64">SSD1306</text>
+  <text x="60" y="123" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#c0caf5">Live OLED</text>
 
-  <line x1="130" y1="112" x2="114" y2="112" stroke="#33ff66" stroke-width="1.5"/>
-  <polygon points="114,109 108,112 114,115" fill="#33ff66"/>
+  <line x1="130" y1="112" x2="114" y2="112" stroke="#00D4FF" stroke-width="1.5"/>
+  <polygon points="114,109 108,112 114,115" fill="#00D4FF"/>
 
-  <rect x="130" y="90" width="160" height="44" rx="5" fill="#081408" stroke="#1a8f3a" stroke-width="1.2"/>
-  <text x="210" y="109" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="10" font-weight="bold" fill="#33ff66">ESP32 Gateway</text>
-  <text x="210" y="123" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="8.5" fill="#c8ffd4">CAN &lt;-&gt; Wi-Fi Bridge</text>
+  <rect x="130" y="90" width="160" height="44" rx="5" fill="#1f2335" stroke="#7aa2f7" stroke-width="1.2"/>
+  <text x="210" y="109" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="10" font-weight="bold" fill="#7aa2f7">ESP32 Gateway</text>
+  <text x="210" y="123" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#c0caf5">CAN &lt;-&gt; Wi-Fi Bridge</text>
 
-  <line x1="290" y1="112" x2="314" y2="112" stroke="#ffb000" stroke-width="1.5" stroke-dasharray="3,2"/>
-  <polygon points="314,109 320,112 314,115" fill="#ffb000"/>
-  <polygon points="296,109 290,112 296,115" fill="#ffb000"/>
+  <line x1="290" y1="112" x2="314" y2="112" stroke="#E7352C" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <polygon points="314,109 320,112 314,115" fill="#E7352C"/>
+  <polygon points="296,109 290,112 296,115" fill="#E7352C"/>
 
-  <rect x="320" y="90" width="88" height="44" rx="5" fill="#181204" stroke="#ffb000" stroke-width="1.2"/>
-  <text x="364" y="109" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="9.5" font-weight="bold" fill="#ffb000">Laptop ML</text>
-  <text x="364" y="123" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="8" fill="#c8ffd4">Fault Diag</text>
+  <rect x="320" y="90" width="88" height="44" rx="5" fill="#2a161b" stroke="#E7352C" stroke-width="1.2"/>
+  <text x="364" y="109" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="9.5" font-weight="bold" fill="#ff7a93">Laptop ML</text>
+  <text x="364" y="123" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8" fill="#c0caf5">Fault Diag</text>
 </svg>

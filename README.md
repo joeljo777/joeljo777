@@ -73,8 +73,8 @@ An EV battery management system for a 4S1P LiFePO4 pack combining deterministic 
 </td>
 <td width="50%" valign="top">
 
-### 🩺 Robotic Hand Vitals Monitor & Control System
-> **ESP32 · MAX30102 · Servo Kinematics · WebSerial · MQTT**
+### 📡 LoRa-Based V2V Collision Avoidance System
+> **ESP32 · LoRa · GPS** · 2025–2026
 
 <img src="assets/proj-v2v.svg" alt="LoRa V2V Collision Avoidance Block Diagram" width="100%"/>
 
@@ -89,8 +89,8 @@ A vehicle-to-vehicle prototype where each vehicle shares its GPS position over a
 <tr>
 <td width="50%" valign="top">
 
-### 🚦 Priority Traffic Light System
-> **Raspberry Pi Pico · HC-12 RF · Embedded C**
+### 💥 Airbag Management System
+> **Embedded C · FreeRTOS · Interrupts · IPC** · 2025
 
 <img src="assets/proj-airbag.svg" alt="Airbag Management System Block Diagram" width="100%"/>
 
@@ -119,12 +119,12 @@ A wearable prototype combining respiratory-rate, SpO₂, and acoustic sensing to
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 Parkinson's Disease Monitoring System
-> **EMG · MPU6050 · Signal Processing**
+### 🧠 Parkinson's Disease Patient Monitoring System
+> **EMG · 6-Axis IMU · Digital Filtering** · 2024–2025
 
 <img src="assets/proj-parkinsons.svg" alt="Parkinson's Monitoring Block Diagram" width="100%"/>
 
-A non-invasive diagnostic aid that analyzes EMG signals and IMU tremor data to monitor Parkinson's symptoms. Designed for real-time acquisition and medical-grade signal processing.
+A wearable monitoring prototype that reads muscle (EMG) and motion (IMU) signals, filters out motion artifacts, and classifies symptoms in real time.
 
 - **Biomedical Sensing:** Dual-modality EMG + 6-axis IMU acquisition
 - **Signal Processing:** Digital filtering to suppress motion artifacts
@@ -133,12 +133,12 @@ A non-invasive diagnostic aid that analyzes EMG signals and IMU tremor data to m
 </td>
 <td width="50%" valign="top">
 
-### 🤖 PID Line Following Robot
-> **PID Controller · IR Sensor Array · Motor Driver**
+### 🔌 Square Wave Inverter Using MOSFET
+> **MOSFET · DC–AC Conversion · TINA-TI** · 2024
 
 <img src="assets/proj-inverter.svg" alt="Square Wave Inverter Block Diagram" width="100%"/>
 
-A closed-loop autonomous robot that tracks a line path with precision using a tuned PID controller and IR sensor array — achieving smooth, responsive trajectory correction at variable speeds.
+A MOSFET-based DC–AC inverter, developed and simulated in TINA-TI, with the output waveform checked for stability.
 
 - **Power Stage:** MOSFET-based DC–AC switching topology
 - **Verification:** Simulation-validated output waveform stability
