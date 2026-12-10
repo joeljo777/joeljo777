@@ -54,72 +54,70 @@ My work lives at the intersection of **bare-metal programming**, **RTOS-based ar
 <tr>
 <td width="50%" valign="top">
 
-### 🩺 Robotic Hand Vitals Monitor & Control System
-> **ESP32 · MAX30102 · Servo Kinematics · WebSerial · MQTT**
+### 📡 LoRa-Based V2V Collision Avoidance System
+> **ESP32 · LoRa · GPS** · 2025–2026
 
-An interactive healthcare automation platform combining 3D-printed tendon-driven finger robotics, optical bio-sensing, and dual telemetry (WebSerial API & Adafruit IO MQTT). Features an automated 6-stage FSM workflow, real-time vitals monitoring (BPM, SpO₂, Temp), failsafe protection, and a 5-page glassmorphism web dashboard.
+A vehicle-to-vehicle prototype where each vehicle shares its GPS position over a LoRa wireless link, works out the distance to the other vehicle, and raises a collision alert when they get too close.
 
 **Key Highlights:**
-- Automated hand detection & 6-stage FSM cycle
-- Tendon-driven finger kinematics with 30s failsafe protection
-- Dual telemetry via WebSerial API & Adafruit IO MQTT
-- 5-page web dashboard with 3D render & CSV/Log export
+- GPS position exchange over LoRa
+- Inter-vehicle distance calculation and collision alerts
+- ESP32 dual-core: communication, distance and alert tasks run concurrently
 
 </td>
 <td width="50%" valign="top">
 
-### 🚦 Priority Traffic Light System
-> **Raspberry Pi Pico · HC-12 RF · Embedded C**
+### 💥 Airbag Management System
+> **Embedded C · FreeRTOS · Interrupts · IPC** · 2025
 
-An RF-based intelligent traffic management system that detects emergency vehicles and dynamically reallocates signal priority, reducing response time with deterministic switching logic.
+A FreeRTOS-based airbag controller prototype that handles crash events quickly and reliably, used to evaluate controller behavior in a safety-critical scenario.
 
 **Key Highlights:**
-- Emergency vehicle priority via RF signaling
-- Real-time signal state machine
-- Inter-node wireless communication
+- Interrupt-priority management for fast event response
+- IPC between tasks for reliable event handling
+- Validated against real-time constraints
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 💥 Airbag Management System
-> **Embedded C · FreeRTOS · ISR · IPC**
+### 🫁 Asthma Guard: Wearable Respiratory Monitor
+> **Respiratory-Rate · SpO₂ · Acoustic Sensors** · 2025–2026
 
-A safety-critical embedded application simulating an automotive airbag controller. Built with FreeRTOS task scheduling, hardware interrupt handling, and inter-process communication, meeting deterministic real-time constraints.
+A wearable prototype that combines respiratory-rate, SpO₂ and acoustic sensing to analyze breathing signals in real time and alert on abnormal breathing.
 
 **Key Highlights:**
-- Deterministic RTOS-based scheduling
-- Hardware interrupt-driven collision detection
-- IPC for fault isolation & safe deployment
+- Multi-sensor fusion for respiratory signal analysis
+- Real-time abnormal-breathing alerts
+- 🏆 **1st Runner-Up**, CMTI Design and Innovation Clinic 2026 (national teams)
 
 </td>
 <td width="50%" valign="top">
 
-### 🧠 Parkinson's Disease Monitoring System
-> **EMG · MPU6050 · Signal Processing**
+### 🧠 Parkinson's Disease Patient Monitoring System
+> **EMG · 6-Axis IMU · Digital Filtering** · 2024–2025
 
-A non-invasive diagnostic aid that analyzes EMG signals and IMU tremor data to monitor Parkinson's symptoms. Designed for real-time acquisition and medical-grade signal processing.
+A wearable monitoring prototype that reads muscle (EMG) and motion (IMU) signals, filters out motion artifacts, and classifies symptoms in real time.
 
 **Key Highlights:**
-- Tremor detection via IMU + EMG fusion
-- Real-time signal analysis pipeline
-- Medical-grade monitoring design
+- EMG + 6-axis IMU sensing
+- Digital filtering to suppress motion artifacts
+- 🏆 **1st Place**, State-Level Hackathon, Karnataka
 
 </td>
 </tr>
 <tr>
 <td colspan="2" valign="top">
 
-### 🤖 PID Line Following Robot
-> **PID Controller · IR Sensor Array · Motor Driver**
+### 🔌 Square Wave Inverter Using MOSFET
+> **MOSFET · DC–AC Conversion · TINA-TI** · 2024
 
-A closed-loop autonomous robot that tracks a line path with precision using a tuned PID controller and IR sensor array, achieving smooth, responsive trajectory correction at variable speeds.
+A MOSFET-based DC–AC inverter, developed and simulated in TINA-TI, with the output waveform checked for stability.
 
 **Key Highlights:**
-- Real-time PID tuning & motor control
-- IR array-based path sensing
-- Closed-loop feedback navigation
+- MOSFET-based DC–AC power stage
+- Simulation-validated output waveform stability
 
 </td>
 </tr>
