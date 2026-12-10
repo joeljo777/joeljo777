@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="150" viewBox="0 0 420 150" role="img" aria-label="Asthma Guard Wearable Respiratory Monitor Block Diagram">
+  <rect width="420" height="150" rx="8" fill="#040804"/>
+  <rect x="1" y="1" width="418" height="148" rx="7" fill="none" stroke="#1a8f3a" stroke-width="1.5"/>
+
+  <text x="14" y="22" font-family="'Courier New', Consolas, monospace" font-size="9" fill="#1a8f3a">WEARABLE MULTI-SENSOR FUSION</text>
+
+  <!-- 3 Sensors stacked -->
+  <rect x="14" y="34" width="96" height="24" rx="4" fill="#081408" stroke="#1a8f3a" stroke-width="1.1"/>
+  <text x="62" y="50" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="9" fill="#c8ffd4">Resp-Rate</text>
+
+  <rect x="14" y="64" width="96" height="24" rx="4" fill="#081408" stroke="#1a8f3a" stroke-width="1.1"/>
+  <text x="62" y="80" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="9" fill="#c8ffd4">SpO2 Optical</text>
+
+  <rect x="14" y="94" width="96" height="24" rx="4" fill="#081408" stroke="#1a8f3a" stroke-width="1.1"/>
+  <text x="62" y="110" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="9" fill="#c8ffd4">Acoustic Mic</text>
+
+  <!-- Lines into Fusion -->
+  <line x1="110" y1="46" x2="136" y2="76" stroke="#33ff66" stroke-width="1.2"/>
+  <line x1="110" y1="76" x2="136" y2="76" stroke="#33ff66" stroke-width="1.2"/>
+  <line x1="110" y1="106" x2="136" y2="76" stroke="#33ff66" stroke-width="1.2"/>
+  <polygon points="136,73 142,76 136,79" fill="#33ff66"/>
+
+  <!-- Fusion Engine -->
+  <rect x="142" y="44" width="132" height="64" rx="5" fill="#0c1f0c" stroke="#33ff66" stroke-width="1.5"/>
+  <text x="208" y="67" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="10" font-weight="bold" fill="#33ff66">Sensor Fusion</text>
+  <text x="208" y="83" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="8.5" fill="#c8ffd4">Real-Time Breathing</text>
+  <text x="208" y="96" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="8.5" fill="#c8ffd4">Signal Analysis</text>
+
+  <line x1="274" y1="76" x2="294" y2="76" stroke="#ffb000" stroke-width="1.5"/>
+  <polygon points="294,73 300,76 294,79" fill="#ffb000"/>
+
+  <!-- Alert -->
+  <rect x="300" y="44" width="106" height="64" rx="5" fill="#181204" stroke="#ffb000" stroke-width="1.2"/>
+  <text x="353" y="70" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="9.5" font-weight="bold" fill="#ffb000">Anomaly</text>
+  <text x="353" y="85" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="9.5" font-weight="bold" fill="#ffb000">Alert</text>
+
+  <text x="210" y="136" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="8.5" fill="#ffb000">AWARD // 1st Runner-Up, CMTI Design &amp; Innovation Clinic 2026</text>
+</svg>
