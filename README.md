@@ -1,59 +1,48 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:03234B,100:E7352C&height=200&section=header&text=Joel%20Jo&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Embedded%20Systems%20Engineer%20%7C%20ECE%204th%20Year&descAlignY=58&descAlign=50" width="100%"/>
+<img src="assets/banner.svg" alt="Joel Jo — Embedded Systems Engineer" width="100%"/>
 
 </div>
+
+<div align="center"><img src="assets/h-about.svg" alt="About Me" width="100%"/></div>
+
+I'm **Joel Jo**, from India 🇮🇳. I'm a 4th-year Electronics & Communication Engineering student, and I love engineering the invisible: firmware, real-time logic and silicon-level thinking that make hardware come alive.
+
+- 🚀 **Building now:** Intelligent BMS, LoRa V2V collision avoidance & Asthma Guard
+- 🎯 **Goal:** to work in **Automotive Embedded**, Edge AI and FPGA
+- 🤝 **Open to:** internships, collaborations and open-source embedded work
+- 💬 **Any questions?** Feel free to reach out!
+
+<div align="center"><img src="assets/h-tech-arsenal.svg" alt="Tech Arsenal" width="100%"/></div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&multiline=true&width=700&height=80&lines=Building+Intelligent+Hardware+Systems;Embedded+C+%7C+RTOS+%7C+ARM+%7C+FPGA+%7C+Edge+AI)](https://git.io/typing-svg)
+<p><sub><b>Languages</b></sub><br/>
+<img src="https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=2de2b0&labelColor=0d1117&color=0d1117" alt="C"/>
+<img src="https://img.shields.io/badge/Embedded_C-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117" alt="Embedded C"/>
+<img src="https://img.shields.io/badge/C++-0d1117?style=for-the-badge&logo=cplusplus&logoColor=2de2b0&labelColor=0d1117&color=0d1117" alt="C++"/>
+<img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=2de2b0&labelColor=0d1117&color=0d1117" alt="Python"/>
+</p>
+
+<p><sub><b>Embedded Platforms</b></sub><br/>
+<img src="https://img.shields.io/badge/STM32-0d1117?style=for-the-badge&logo=stmicroelectronics&logoColor=2de2b0&labelColor=0d1117&color=0d1117" alt="STM32"/>
+<img src="https://img.shields.io/badge/ESP32-0d1117?style=for-the-badge&logo=espressif&logoColor=2de2b0&labelColor=0d1117&color=0d1117" alt="ESP32"/>
+<img src="https://img.shields.io/badge/Raspberry_Pi_Pico-0d1117?style=for-the-badge&logo=raspberrypi&logoColor=2de2b0&labelColor=0d1117&color=0d1117" alt="Raspberry Pi Pico"/>
+<img src="https://img.shields.io/badge/Arduino-0d1117?style=for-the-badge&logo=arduino&logoColor=2de2b0&labelColor=0d1117&color=0d1117" alt="Arduino"/>
+</p>
+
+<p><sub><b>Tools</b></sub><br/>
+<img src="https://img.shields.io/badge/FreeRTOS-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117" alt="FreeRTOS"/>
+<img src="https://img.shields.io/badge/MATLAB-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117" alt="MATLAB"/>
+<img src="https://img.shields.io/badge/Simulink-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117" alt="Simulink"/>
+<img src="https://img.shields.io/badge/STM32CubeIDE-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117" alt="STM32CubeIDE"/>
+<img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=2de2b0&labelColor=0d1117&color=0d1117" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=2de2b0&labelColor=0d1117&color=0d1117" alt="GitHub"/>
+</p>
 
 </div>
 
----
-
-## ⚡ About Me
-
-> I engineer the invisible — the firmware, the real-time logic, the silicon-level thinking that makes hardware come alive.
-
-I'm a **4th-year Electronics & Communication Engineering student** with a razor-sharp focus on embedded systems. I don't just write code — I design systems that operate under real-world constraints: tight timing budgets, limited memory, and zero tolerance for failure.
-
-My work lives at the intersection of **bare-metal programming**, **RTOS-based architectures**, and **AI at the edge** — building things that are not just functional, but robust, deterministic, and efficient.
-
----
-
-## 🧰 Tech Arsenal
-
-<div align="center">
-
-### ⚙️ Languages
-
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Embedded C](https://img.shields.io/badge/Embedded_C-004482?style=for-the-badge)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### 🔌 Embedded Platforms
-
-![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge)
-![Raspberry Pi Pico](https://img.shields.io/badge/Raspberry_Pi_Pico-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-
-### 🛠️ Tools & Environments
-
-![FreeRTOS](https://img.shields.io/badge/FreeRTOS-green?style=for-the-badge)
-![MATLAB](https://img.shields.io/badge/MATLAB-FF6B00?style=for-the-badge)
-![Simulink](https://img.shields.io/badge/Simulink-FF6B00?style=for-the-badge)
-![STM32CubeIDE](https://img.shields.io/badge/STM32CubeIDE-03234B?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-</div>
-
----
-
-## 🚀 Featured Projects
+<div align="center"><img src="assets/h-projects.svg" alt="Featured Projects" width="100%"/></div>
 
 <table>
 <tr>
@@ -147,76 +136,56 @@ A MOSFET-based DC–AC inverter, developed and simulated in TINA-TI, with the ou
 </tr>
 </table>
 
----
+<div align="center"><img src="assets/h-current-focus.svg" alt="Current Focus" width="100%"/></div>
 
-## 📡 Current Focus
+- 🔧 Advanced STM32 (Timers, DMA, Communication)
+- 🚗 Automotive Embedded: CAN, LIN, Diagnostics
+- 🐧 Embedded Linux & Custom Device Drivers
+- 🧠 Edge AI / TinyML on Microcontrollers
+- 🔷 FPGA-based Signal Processing & AI Accelerators
 
-```
-┌─────────────────────────────────────────────────────┐
-│  🔧  Advanced STM32 (Timers, DMA, Communication)    │
-│  🚗  Automotive Embedded — CAN, LIN, Diagnostics    │
-│  🐧  Embedded Linux & Custom Device Drivers         │
-│  🧠  Edge AI / TinyML on Microcontrollers           │
-│  🔷  FPGA-based Signal Processing & AI Accelerators │
-└─────────────────────────────────────────────────────┘
-```
-
----
-
-## 📊 GitHub Stats
+<div align="center"><img src="assets/h-stats.svg" alt="Languages and activity" width="100%"/></div>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=joeljo777&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="165"/>
+<img src="assets/languages.svg" alt="Languages and activity" width="100%"/>
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=joeljo777&show_icons=true&hide_border=false&count_private=true&include_all_commits=true&bg_color=0b0f15&title_color=2de2b0&icon_color=2de2b0&text_color=c9d1d9&border_color=e6edf3" height="165"/>
 &nbsp;
-<img src="https://streak-stats.demolab.com?user=joeljo777&theme=tokyonight&hide_border=true&timezone=Asia/Kolkata&v=20260810" height="165"/>
+<img src="https://streak-stats.demolab.com?user=joeljo777&hide_border=false&timezone=Asia/Kolkata&background=0b0f15&border=e6edf3&stroke=30363d&ring=2de2b0&fire=2de2b0&currStreakNum=2de2b0&sideNums=c9d1d9&currStreakLabel=2de2b0&sideLabels=8b949e&dates=8b949e&v=20260810" height="165"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=joeljo777&bg_color=0b0f15&color=2de2b0&line=2de2b0&point=ffffff&area_color=2de2b0&area=true&hide_border=true" width="100%"/>
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=joeljo777&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=joeljo777&color=00D4FF&style=for-the-badge&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=joeljo777&color=0e8a8a&style=flat-square&label=PROFILE+VIEWS)
 
 </div>
 
----
+<div align="center"><img src="assets/h-collaborate.svg" alt="Open to Collaborate" width="100%"/></div>
 
-## 🤝 Open to Collaborate
+- 🔩 **Embedded Systems**: bare-metal or RTOS-based projects
+- 🚗 **Automotive Embedded**: CAN, LIN, diagnostics
+- 🤖 **Robotics**: control systems, sensor fusion, autonomy
+- 🧠 **Edge AI / TinyML**: inference on constrained hardware
+- 🔷 **FPGA Development**: digital design, hardware acceleration
+- 🌐 **Open Source Embedded**: firmware libraries & drivers
 
-I'm actively looking to collaborate on:
-
-- 🔩 **Embedded Systems** — bare-metal or RTOS-based projects
-- 🚗 **Automotive Embedded** — CAN, LIN, diagnostics
-- 🤖 **Robotics** — control systems, sensor fusion, autonomy
-- 🧠 **Edge AI / TinyML** — inference on constrained hardware
-- 🔷 **FPGA Development** — digital design, hardware acceleration
-- 🌐 **Open Source Embedded** — firmware libraries & drivers
-
-If you're building something in the embedded space and need a hardware-minded collaborator — let's talk.
-
----
-
-## 📫 Connect With Me
+<div align="center"><img src="assets/h-connect.svg" alt="Contacts" width="100%"/></div>
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-joeljo777.vercel.app/)
+<a href="https://linkedin.com/"><img src="https://img.shields.io/badge/LINKEDIN-0e8a8a?style=flat-square&logo=linkedin&logoColor=white" alt="LINKEDIN"/></a>
+<a href="mailto:your@email.com"><img src="https://img.shields.io/badge/GMAIL-0e8a8a?style=flat-square&logo=gmail&logoColor=white" alt="GMAIL"/></a>
+<a href="https://portfolio-joeljo777.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-0e8a8a?style=flat-square&logo=vercel&logoColor=white" alt="PORTFOLIO"/></a>
+<a href="https://github.com/{user}"><img src="https://img.shields.io/badge/GITHUB-0e8a8a?style=flat-square&logo=github&logoColor=white" alt="GITHUB"/></a>
+
+<br/><br/>
+
+<img src="assets/footer.svg" alt="$ exit 0" width="100%"/>
 
 </div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E7352C,100:03234B&height=120&section=footer" width="100%"/>
-
-*"The best embedded systems are the ones nobody notices — because they just work."* ⚡
-
-</div>
-
-
-# **The CHASE Continues**   

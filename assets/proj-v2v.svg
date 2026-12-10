@@ -1,38 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="150" viewBox="0 0 420 150" role="img" aria-label="LoRa V2V Collision Avoidance Block Diagram">
-  <rect width="420" height="150" rx="8" fill="#1a1b27"/>
-  <rect x="1" y="1" width="418" height="148" rx="7" fill="none" stroke="#292e42" stroke-width="1.5"/>
+  <rect width="420" height="150" rx="8" fill="#0b0f15"/>
+  <rect x="1" y="1" width="418" height="148" rx="7" fill="none" stroke="#30363d" stroke-width="1.5"/>
 
-  <text x="14" y="22" font-family="'Fira Code', Consolas, monospace" font-size="9" fill="#7aa2f7">VEHICLE_A // DUAL-CORE NODE</text>
+  <text x="14" y="22" font-family="'Fira Code', Consolas, monospace" font-size="9" fill="#4a90e2">VEHICLE_A // DUAL-CORE NODE</text>
 
   <!-- GPS -->
-  <rect x="14" y="34" width="82" height="46" rx="5" fill="#1f2335" stroke="#3b4261" stroke-width="1.2"/>
-  <text x="55" y="54" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="10" font-weight="bold" fill="#ff9e64">GPS</text>
-  <text x="55" y="68" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#c0caf5">Lat / Lon</text>
+  <rect x="14" y="34" width="82" height="46" rx="5" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
+  <text x="55" y="54" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="10" font-weight="bold" fill="#f0a14a">GPS</text>
+  <text x="55" y="68" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#c9d1d9">Lat / Lon</text>
 
-  <line x1="96" y1="57" x2="116" y2="57" stroke="#00D4FF" stroke-width="1.5"/>
-  <polygon points="116,54 122,57 116,60" fill="#00D4FF"/>
+  <line x1="96" y1="57" x2="116" y2="57" stroke="#2de2b0" stroke-width="1.5"/>
+  <polygon points="116,54 122,57 116,60" fill="#2de2b0"/>
 
   <!-- ESP32 Dual Core -->
-  <rect x="122" y="34" width="146" height="62" rx="5" fill="#03234B" stroke="#00D4FF" stroke-width="1.5"/>
-  <text x="195" y="51" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="10" font-weight="bold" fill="#00D4FF">ESP32 Dual-Core</text>
-  <text x="195" y="66" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#c0caf5">Core 0: LoRa Comms</text>
-  <text x="195" y="81" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#c0caf5">Core 1: Haversine Dist</text>
+  <rect x="122" y="34" width="146" height="62" rx="5" fill="#07241d" stroke="#2de2b0" stroke-width="1.5"/>
+  <text x="195" y="51" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="10" font-weight="bold" fill="#2de2b0">ESP32 Dual-Core</text>
+  <text x="195" y="66" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#c9d1d9">Core 0: LoRa Comms</text>
+  <text x="195" y="81" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#c9d1d9">Core 1: Haversine Dist</text>
 
   <!-- LoRa RF link -->
-  <line x1="268" y1="57" x2="306" y2="57" stroke="#ff9e64" stroke-width="1.5" stroke-dasharray="3,2"/>
-  <polygon points="306,54 312,57 306,60" fill="#ff9e64"/>
-  <polygon points="274,54 268,57 274,60" fill="#ff9e64"/>
-  <text x="290" y="48" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#ff9e64">LoRa RF</text>
+  <line x1="268" y1="57" x2="306" y2="57" stroke="#f0a14a" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <polygon points="306,54 312,57 306,60" fill="#f0a14a"/>
+  <polygon points="274,54 268,57 274,60" fill="#f0a14a"/>
+  <text x="290" y="48" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#f0a14a">LoRa RF</text>
 
   <!-- Peer Vehicle -->
-  <rect x="312" y="34" width="94" height="46" rx="5" fill="#1f2335" stroke="#7aa2f7" stroke-width="1.2"/>
-  <text x="359" y="54" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="10" font-weight="bold" fill="#7aa2f7">VEHICLE_B</text>
-  <text x="359" y="68" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#c0caf5">Peer Beacon</text>
+  <rect x="312" y="34" width="94" height="46" rx="5" fill="#0d1117" stroke="#4a90e2" stroke-width="1.2"/>
+  <text x="359" y="54" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="10" font-weight="bold" fill="#4a90e2">VEHICLE_B</text>
+  <text x="359" y="68" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#c9d1d9">Peer Beacon</text>
 
   <!-- Alert Output -->
-  <line x1="195" y1="96" x2="195" y2="112" stroke="#E7352C" stroke-width="1.5"/>
-  <polygon points="192,110 195,116 198,110" fill="#E7352C"/>
+  <line x1="195" y1="96" x2="195" y2="112" stroke="#a259f7" stroke-width="1.5"/>
+  <polygon points="192,110 195,116 198,110" fill="#a259f7"/>
 
-  <rect x="110" y="116" width="170" height="24" rx="4" fill="#2a161b" stroke="#E7352C" stroke-width="1.2"/>
-  <text x="195" y="132" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="9.5" font-weight="bold" fill="#ff7a93">PROXIMITY COLLISION ALERT</text>
+  <rect x="110" y="116" width="170" height="24" rx="4" fill="#1a1228" stroke="#a259f7" stroke-width="1.2"/>
+  <text x="195" y="132" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="9.5" font-weight="bold" fill="#c9a4ff">PROXIMITY COLLISION ALERT</text>
 </svg>

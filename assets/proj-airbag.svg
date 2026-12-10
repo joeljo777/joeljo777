@@ -1,32 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="150" viewBox="0 0 420 150" role="img" aria-label="Airbag Management System Block Diagram">
-  <rect width="420" height="150" rx="8" fill="#1a1b27"/>
-  <rect x="1" y="1" width="418" height="148" rx="7" fill="none" stroke="#292e42" stroke-width="1.5"/>
+  <rect width="420" height="150" rx="8" fill="#0b0f15"/>
+  <rect x="1" y="1" width="418" height="148" rx="7" fill="none" stroke="#30363d" stroke-width="1.5"/>
 
-  <text x="14" y="22" font-family="'Fira Code', Consolas, monospace" font-size="9" fill="#7aa2f7">SAFETY-CRITICAL RTOS PIPELINE</text>
+  <text x="14" y="22" font-family="'Fira Code', Consolas, monospace" font-size="9" fill="#4a90e2">SAFETY-CRITICAL RTOS PIPELINE</text>
 
   <!-- Crash Sensor ISR -->
-  <rect x="14" y="42" width="84" height="58" rx="5" fill="#2a161b" stroke="#E7352C" stroke-width="1.2"/>
-  <text x="56" y="66" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="10" font-weight="bold" fill="#ff7a93">Impact ISR</text>
-  <text x="56" y="82" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#c0caf5">High Prio</text>
+  <rect x="14" y="42" width="84" height="58" rx="5" fill="#1a1228" stroke="#a259f7" stroke-width="1.2"/>
+  <text x="56" y="66" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="10" font-weight="bold" fill="#c9a4ff">Impact ISR</text>
+  <text x="56" y="82" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#c9d1d9">High Prio</text>
 
-  <line x1="98" y1="71" x2="118" y2="71" stroke="#E7352C" stroke-width="1.5"/>
-  <polygon points="118,68 124,71 118,74" fill="#E7352C"/>
+  <line x1="98" y1="71" x2="118" y2="71" stroke="#a259f7" stroke-width="1.5"/>
+  <polygon points="118,68 124,71 118,74" fill="#a259f7"/>
 
   <!-- FreeRTOS IPC -->
-  <rect x="124" y="42" width="154" height="58" rx="5" fill="#03234B" stroke="#00D4FF" stroke-width="1.5"/>
-  <text x="201" y="61" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="10" font-weight="bold" fill="#00D4FF">FreeRTOS Kernel</text>
-  <text x="201" y="77" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#c0caf5">IPC Queue / Semaphores</text>
-  <text x="201" y="91" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8" fill="#7aa2f7">Deterministic Scheduling</text>
+  <rect x="124" y="42" width="154" height="58" rx="5" fill="#07241d" stroke="#2de2b0" stroke-width="1.5"/>
+  <text x="201" y="61" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="10" font-weight="bold" fill="#2de2b0">FreeRTOS Kernel</text>
+  <text x="201" y="77" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#c9d1d9">IPC Queue / Semaphores</text>
+  <text x="201" y="91" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8" fill="#4a90e2">Deterministic Scheduling</text>
 
-  <line x1="278" y1="71" x2="298" y2="71" stroke="#00D4FF" stroke-width="1.5"/>
-  <polygon points="298,68 304,71 298,74" fill="#00D4FF"/>
+  <line x1="278" y1="71" x2="298" y2="71" stroke="#2de2b0" stroke-width="1.5"/>
+  <polygon points="298,68 304,71 298,74" fill="#2de2b0"/>
 
   <!-- Deployment Task -->
-  <rect x="304" y="42" width="102" height="58" rx="5" fill="#1f2335" stroke="#7aa2f7" stroke-width="1.2"/>
-  <text x="355" y="66" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="10" font-weight="bold" fill="#7aa2f7">Deploy Task</text>
-  <text x="355" y="82" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#c0caf5">Actuator</text>
+  <rect x="304" y="42" width="102" height="58" rx="5" fill="#0d1117" stroke="#4a90e2" stroke-width="1.2"/>
+  <text x="355" y="66" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="10" font-weight="bold" fill="#4a90e2">Deploy Task</text>
+  <text x="355" y="82" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#c9d1d9">Actuator</text>
 
   <!-- Timing bar -->
-  <rect x="14" y="114" width="392" height="22" rx="4" fill="#1f2335" stroke="#3b4261" stroke-width="1"/>
-  <text x="210" y="129" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="9" fill="#c0caf5">INTERRUPT LATENCY &amp; REAL-TIME DEADLINE VALIDATED</text>
+  <rect x="14" y="114" width="392" height="22" rx="4" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <text x="210" y="129" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="9" fill="#c9d1d9">INTERRUPT LATENCY &amp; REAL-TIME DEADLINE VALIDATED</text>
 </svg>

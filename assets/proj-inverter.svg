@@ -1,38 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="150" viewBox="0 0 420 150" role="img" aria-label="Square Wave Inverter Using MOSFET Block Diagram">
-  <rect width="420" height="150" rx="8" fill="#1a1b27"/>
-  <rect x="1" y="1" width="418" height="148" rx="7" fill="none" stroke="#292e42" stroke-width="1.5"/>
+  <rect width="420" height="150" rx="8" fill="#0b0f15"/>
+  <rect x="1" y="1" width="418" height="148" rx="7" fill="none" stroke="#30363d" stroke-width="1.5"/>
 
-  <text x="14" y="22" font-family="'Fira Code', Consolas, monospace" font-size="9" fill="#7aa2f7">POWER ELECTRONICS // TINA-TI SIMULATION</text>
+  <text x="14" y="22" font-family="'Fira Code', Consolas, monospace" font-size="9" fill="#4a90e2">POWER ELECTRONICS // TINA-TI SIMULATION</text>
 
   <!-- DC Input -->
-  <rect x="14" y="44" width="76" height="58" rx="5" fill="#1f2335" stroke="#3b4261" stroke-width="1.2"/>
-  <text x="52" y="69" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="10" font-weight="bold" fill="#ff9e64">DC Bus</text>
-  <text x="52" y="85" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#c0caf5">Input</text>
+  <rect x="14" y="44" width="76" height="58" rx="5" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
+  <text x="52" y="69" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="10" font-weight="bold" fill="#f0a14a">DC Bus</text>
+  <text x="52" y="85" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#c9d1d9">Input</text>
 
-  <line x1="90" y1="73" x2="108" y2="73" stroke="#00D4FF" stroke-width="1.5"/>
-  <polygon points="108,70 114,73 108,76" fill="#00D4FF"/>
+  <line x1="90" y1="73" x2="108" y2="73" stroke="#2de2b0" stroke-width="1.5"/>
+  <polygon points="108,70 114,73 108,76" fill="#2de2b0"/>
 
   <!-- Gate Drive -->
-  <rect x="114" y="44" width="90" height="58" rx="5" fill="#1f2335" stroke="#7aa2f7" stroke-width="1.2"/>
-  <text x="159" y="68" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="9.5" font-weight="bold" fill="#7aa2f7">Oscillator</text>
-  <text x="159" y="84" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#c0caf5">Gate Drive</text>
+  <rect x="114" y="44" width="90" height="58" rx="5" fill="#0d1117" stroke="#4a90e2" stroke-width="1.2"/>
+  <text x="159" y="68" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="9.5" font-weight="bold" fill="#4a90e2">Oscillator</text>
+  <text x="159" y="84" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#c9d1d9">Gate Drive</text>
 
-  <line x1="204" y1="73" x2="222" y2="73" stroke="#00D4FF" stroke-width="1.5"/>
-  <polygon points="222,70 228,73 222,76" fill="#00D4FF"/>
+  <line x1="204" y1="73" x2="222" y2="73" stroke="#2de2b0" stroke-width="1.5"/>
+  <polygon points="222,70 228,73 222,76" fill="#2de2b0"/>
 
   <!-- MOSFET Stage -->
-  <rect x="228" y="44" width="90" height="58" rx="5" fill="#03234B" stroke="#00D4FF" stroke-width="1.5"/>
-  <text x="273" y="68" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="9.5" font-weight="bold" fill="#00D4FF">MOSFET</text>
-  <text x="273" y="84" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#c0caf5">Power Stage</text>
+  <rect x="228" y="44" width="90" height="58" rx="5" fill="#07241d" stroke="#2de2b0" stroke-width="1.5"/>
+  <text x="273" y="68" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="9.5" font-weight="bold" fill="#2de2b0">MOSFET</text>
+  <text x="273" y="84" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#c9d1d9">Power Stage</text>
 
-  <line x1="318" y1="73" x2="336" y2="73" stroke="#E7352C" stroke-width="1.5"/>
-  <polygon points="336,70 342,73 336,76" fill="#E7352C"/>
+  <line x1="318" y1="73" x2="336" y2="73" stroke="#a259f7" stroke-width="1.5"/>
+  <polygon points="336,70 342,73 336,76" fill="#a259f7"/>
 
   <!-- AC Output -->
-  <rect x="342" y="44" width="64" height="58" rx="5" fill="#2a161b" stroke="#E7352C" stroke-width="1.2"/>
-  <text x="374" y="66" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="10" font-weight="bold" fill="#ff7a93">AC Out</text>
+  <rect x="342" y="44" width="64" height="58" rx="5" fill="#1a1228" stroke="#a259f7" stroke-width="1.2"/>
+  <text x="374" y="66" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="10" font-weight="bold" fill="#c9a4ff">AC Out</text>
   <!-- Square wave icon -->
-  <polyline points="355,89 355,78 368,78 368,89 381,89 381,78 393,78 393,89" fill="none" stroke="#00D4FF" stroke-width="1.5"/>
+  <polyline points="355,89 355,78 368,78 368,89 381,89 381,78 393,78 393,89" fill="none" stroke="#2de2b0" stroke-width="1.5"/>
 
-  <text x="210" y="130" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#c0caf5">DC-AC CONVERSION // WAVEFORM STABILITY VALIDATED</text>
+  <text x="210" y="130" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#c9d1d9">DC-AC CONVERSION // WAVEFORM STABILITY VALIDATED</text>
 </svg>
