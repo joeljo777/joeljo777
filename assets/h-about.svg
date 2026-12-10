@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" role="img" aria-label="About">
+  <rect width="900" height="56" rx="10" fill="#040804"/>
+  <rect x="1" y="1" width="898" height="54" rx="9" fill="none" stroke="#1a8f3a" stroke-width="2"/>
+  <text x="20" y="36" font-family="'Courier New', Consolas, 'Liberation Mono', monospace" font-size="24" fill="#ffb000">&gt;</text>
+  <text x="46" y="36" font-family="'Courier New', Consolas, 'Liberation Mono', monospace" font-size="24" font-weight="bold" letter-spacing="4" fill="#33ff66">ABOUT</text>
+  <text x="158" y="35" font-family="'Courier New', Consolas, 'Liberation Mono', monospace" font-size="18" fill="#1a8f3a">./about.sh</text>
+  <text x="880" y="35" text-anchor="end" font-family="'Courier New', Consolas, 'Liberation Mono', monospace" font-size="18" fill="#1a8f3a">[0x01]</text>
+  <rect x="294" y="18" width="12" height="24" fill="#33ff66" opacity="0">
+    <animate attributeName="opacity" values="1;0" dur="1s" calcMode="discrete" repeatCount="indefinite"/>
+  </rect>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="70" viewBox="0 0 900 70" role="img" aria-label="End of file">
+  <rect width="900" height="70" rx="10" fill="#040804"/>
+  <rect x="1" y="1" width="898" height="68" rx="9" fill="none" stroke="#1a8f3a" stroke-width="2"/>
+  <text x="450.0" y="31" text-anchor="middle" font-family="'Courier New', Consolas, 'Liberation Mono', monospace" font-size="20" fill="#33ff66">$ exit 0</text>
+  <text x="450.0" y="55" text-anchor="middle" font-family="'Courier New', Consolas, 'Liberation Mono', monospace" font-size="16" fill="#1a8f3a">[ process finished - system halted gracefully ]</text>
+</svg>
