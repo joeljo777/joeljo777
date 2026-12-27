@@ -150,12 +150,6 @@ A MOSFET-based DC–AC inverter, developed and simulated in TINA-TI, with the ou
 
 <img src="assets/languages.svg" alt="Languages and activity" width="100%"/>
 
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=joeljo777&show_icons=true&hide_border=false&count_private=true&include_all_commits=true&bg_color=0b0f15&title_color=2de2b0&icon_color=2de2b0&text_color=c9d1d9&border_color=e6edf3" height="165"/>
-&nbsp;
-<img src="https://streak-stats.demolab.com?user=joeljo777&hide_border=false&timezone=Asia/Kolkata&background=0b0f15&border=e6edf3&stroke=30363d&ring=2de2b0&fire=2de2b0&currStreakNum=2de2b0&sideNums=c9d1d9&currStreakLabel=2de2b0&sideLabels=8b949e&dates=8b949e&v=20261227" height="165"/>
-
 <br/><br/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=joeljo777&bg_color=0b0f15&color=2de2b0&line=2de2b0&point=ffffff&area_color=2de2b0&area=true&hide_border=true" width="100%"/>
