@@ -2,17 +2,17 @@
   <rect width="420" height="150" rx="8" fill="#0b0f15"/>
   <rect x="1" y="1" width="418" height="148" rx="7" fill="none" stroke="#30363d" stroke-width="1.5"/>
 
-  <text x="14" y="22" font-family="'Fira Code', Consolas, monospace" font-size="9" fill="#4a90e2">WEARABLE MULTI-SENSOR FUSION</text>
+  <text x="14" y="22" font-family="'Courier New', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#8b949e">WEARABLE MULTI-SENSOR FUSION</text>
 
   <!-- 3 Sensors stacked -->
   <rect x="14" y="34" width="96" height="24" rx="4" fill="#0d1117" stroke="#30363d" stroke-width="1.1"/>
-  <text x="62" y="50" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="9" fill="#c9d1d9">Resp-Rate</text>
+  <text x="62" y="50" text-anchor="middle" font-family="'Courier New', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#e6edf3">Resp-Rate</text>
 
   <rect x="14" y="64" width="96" height="24" rx="4" fill="#0d1117" stroke="#30363d" stroke-width="1.1"/>
-  <text x="62" y="80" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="9" fill="#c9d1d9">SpO2 Optical</text>
+  <text x="62" y="80" text-anchor="middle" font-family="'Courier New', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#e6edf3">SpO2 Optical</text>
 
   <rect x="14" y="94" width="96" height="24" rx="4" fill="#0d1117" stroke="#30363d" stroke-width="1.1"/>
-  <text x="62" y="110" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="9" fill="#c9d1d9">Acoustic Mic</text>
+  <text x="62" y="110" text-anchor="middle" font-family="'Courier New', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#e6edf3">Acoustic Mic</text>
 
   <!-- Lines into Fusion -->
   <line x1="110" y1="46" x2="136" y2="76" stroke="#2de2b0" stroke-width="1.2"/>
@@ -21,18 +21,18 @@
   <polygon points="136,73 142,76 136,79" fill="#2de2b0"/>
 
   <!-- Fusion Engine -->
-  <rect x="142" y="44" width="132" height="64" rx="5" fill="#07241d" stroke="#2de2b0" stroke-width="1.5"/>
-  <text x="208" y="67" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="10" font-weight="bold" fill="#2de2b0">Sensor Fusion</text>
-  <text x="208" y="83" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#c9d1d9">Real-Time Breathing</text>
-  <text x="208" y="96" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#c9d1d9">Signal Analysis</text>
+  <rect x="142" y="44" width="132" height="64" rx="5" fill="#0b1f1c" stroke="#2de2b0" stroke-width="1.5"/>
+  <text x="208" y="67" text-anchor="middle" font-family="'Courier New', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="bold" fill="#2de2b0">Sensor Fusion</text>
+  <text x="208" y="83" text-anchor="middle" font-family="'Courier New', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#c9d1d9">Real-Time Breathing</text>
+  <text x="208" y="96" text-anchor="middle" font-family="'Courier New', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#c9d1d9">Signal Analysis</text>
 
-  <line x1="274" y1="76" x2="294" y2="76" stroke="#a259f7" stroke-width="1.5"/>
-  <polygon points="294,73 300,76 294,79" fill="#a259f7"/>
+  <line x1="274" y1="76" x2="294" y2="76" stroke="#f0432e" stroke-width="1.5"/>
+  <polygon points="294,73 300,76 294,79" fill="#f0432e"/>
 
   <!-- Alert -->
-  <rect x="300" y="44" width="106" height="64" rx="5" fill="#1a1228" stroke="#a259f7" stroke-width="1.2"/>
-  <text x="353" y="70" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="9.5" font-weight="bold" fill="#c9a4ff">Anomaly</text>
-  <text x="353" y="85" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="9.5" font-weight="bold" fill="#c9a4ff">Alert</text>
+  <rect x="300" y="44" width="106" height="64" rx="5" fill="#1c1113" stroke="#f0432e" stroke-width="1.2"/>
+  <text x="353" y="70" text-anchor="middle" font-family="'Courier New', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="bold" fill="#f0432e">Anomaly</text>
+  <text x="353" y="85" text-anchor="middle" font-family="'Courier New', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="bold" fill="#f0432e">Alert</text>
 
-  <text x="210" y="136" text-anchor="middle" font-family="'Fira Code', Consolas, monospace" font-size="8.5" fill="#f0a14a">AWARD // 1st Runner-Up, CMTI Design &amp; Innovation Clinic 2026</text>
+  <text x="210" y="136" text-anchor="middle" font-family="'Courier New', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#2de2b0">AWARD // 1st Runner-Up, CMTI Design &amp; Innovation Clinic 2026</text>
 </svg>

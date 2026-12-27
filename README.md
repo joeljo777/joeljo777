@@ -154,7 +154,7 @@ A MOSFET-based DC–AC inverter, developed and simulated in TINA-TI, with the ou
 
 <img src="https://github-readme-stats.vercel.app/api?username=joeljo777&show_icons=true&hide_border=false&count_private=true&include_all_commits=true&bg_color=0b0f15&title_color=2de2b0&icon_color=2de2b0&text_color=c9d1d9&border_color=e6edf3" height="165"/>
 &nbsp;
-<img src="https://streak-stats.demolab.com?user=joeljo777&hide_border=false&timezone=Asia/Kolkata&background=0b0f15&border=e6edf3&stroke=30363d&ring=2de2b0&fire=2de2b0&currStreakNum=2de2b0&sideNums=c9d1d9&currStreakLabel=2de2b0&sideLabels=8b949e&dates=8b949e&v=20260810" height="165"/>
+<img src="https://streak-stats.demolab.com?user=joeljo777&hide_border=false&timezone=Asia/Kolkata&background=0b0f15&border=e6edf3&stroke=30363d&ring=2de2b0&fire=2de2b0&currStreakNum=2de2b0&sideNums=c9d1d9&currStreakLabel=2de2b0&sideLabels=8b949e&dates=8b949e&v=20261227" height="165"/>
 
 <br/><br/>
 
@@ -182,7 +182,7 @@ A MOSFET-based DC–AC inverter, developed and simulated in TINA-TI, with the ou
 <a href="https://linkedin.com/"><img src="https://img.shields.io/badge/LINKEDIN-0e8a8a?style=flat-square&logo=linkedin&logoColor=white" alt="LINKEDIN"/></a>
 <a href="mailto:your@email.com"><img src="https://img.shields.io/badge/GMAIL-0e8a8a?style=flat-square&logo=gmail&logoColor=white" alt="GMAIL"/></a>
 <a href="https://portfolio-joeljo777.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-0e8a8a?style=flat-square&logo=vercel&logoColor=white" alt="PORTFOLIO"/></a>
-<a href="https://github.com/{user}"><img src="https://img.shields.io/badge/GITHUB-0e8a8a?style=flat-square&logo=github&logoColor=white" alt="GITHUB"/></a>
+<a href="https://github.com/joeljo777"><img src="https://img.shields.io/badge/GITHUB-0e8a8a?style=flat-square&logo=github&logoColor=white" alt="GITHUB"/></a>
 
 <br/><br/>
 
