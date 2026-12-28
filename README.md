@@ -17,28 +17,7 @@ I'm **Joel Jo**, from India 🇮🇳. I'm a 4th-year Electronics & Communication
 
 <div align="center">
 
-<p><sub><b>Languages</b></sub><br/>
-<img src="https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=2de2b0&labelColor=0d1117&color=0d1117" alt="C"/>
-<img src="https://img.shields.io/badge/Embedded_C-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117" alt="Embedded C"/>
-<img src="https://img.shields.io/badge/C++-0d1117?style=for-the-badge&logo=cplusplus&logoColor=2de2b0&labelColor=0d1117&color=0d1117" alt="C++"/>
-<img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=2de2b0&labelColor=0d1117&color=0d1117" alt="Python"/>
-</p>
-
-<p><sub><b>Embedded Platforms</b></sub><br/>
-<img src="https://img.shields.io/badge/STM32-0d1117?style=for-the-badge&logo=stmicroelectronics&logoColor=2de2b0&labelColor=0d1117&color=0d1117" alt="STM32"/>
-<img src="https://img.shields.io/badge/ESP32-0d1117?style=for-the-badge&logo=espressif&logoColor=2de2b0&labelColor=0d1117&color=0d1117" alt="ESP32"/>
-<img src="https://img.shields.io/badge/Raspberry_Pi_Pico-0d1117?style=for-the-badge&logo=raspberrypi&logoColor=2de2b0&labelColor=0d1117&color=0d1117" alt="Raspberry Pi Pico"/>
-<img src="https://img.shields.io/badge/Arduino-0d1117?style=for-the-badge&logo=arduino&logoColor=2de2b0&labelColor=0d1117&color=0d1117" alt="Arduino"/>
-</p>
-
-<p><sub><b>Tools</b></sub><br/>
-<img src="https://img.shields.io/badge/FreeRTOS-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117" alt="FreeRTOS"/>
-<img src="https://img.shields.io/badge/MATLAB-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117" alt="MATLAB"/>
-<img src="https://img.shields.io/badge/Simulink-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117" alt="Simulink"/>
-<img src="https://img.shields.io/badge/STM32CubeIDE-0d1117?style=for-the-badge&labelColor=0d1117&color=0d1117" alt="STM32CubeIDE"/>
-<img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=2de2b0&labelColor=0d1117&color=0d1117" alt="Git"/>
-<img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=2de2b0&labelColor=0d1117&color=0d1117" alt="GitHub"/>
-</p>
+<img src="assets/tech-arsenal.svg" alt="Tech Arsenal: Languages, Embedded Platforms, and Tools" width="100%"/>
 
 </div>
 
@@ -149,6 +128,10 @@ A MOSFET-based DC–AC inverter, developed and simulated in TINA-TI, with the ou
 <div align="center">
 
 <img src="assets/languages.svg" alt="Languages and activity" width="100%"/>
+
+<br/>
+
+<img src="assets/streak.svg" alt="Commit streak" width="100%"/>
 
 <br/><br/>
 

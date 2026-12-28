@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="236" viewBox="0 0 860 236" role="img" aria-label="Tech Arsenal">
+  <rect width="860" height="236" rx="10" fill="#07090d"/>
+  <rect x="6" y="6" width="848" height="224" rx="10" fill="#0b0f15" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Row 1: Languages -->
+  <text x="430" y="34" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#8b949e">Languages</text>
+  <g transform="translate(225,44)">
+    <rect x="0" y="0" width="76" height="30" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
+    <circle cx="14" cy="15" r="3.5" fill="#2de2b0"/>
+    <text x="44" y="19" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="12" font-weight="bold" fill="#e6edf3">C</text>
+
+    <rect x="88" y="0" width="122" height="30" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
+    <circle cx="102" cy="15" r="3.5" fill="#2de2b0"/>
+    <text x="155" y="19" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="12" font-weight="bold" fill="#e6edf3">Embedded C</text>
+
+    <rect x="222" y="0" width="84" height="30" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
+    <circle cx="236" cy="15" r="3.5" fill="#2de2b0"/>
+    <text x="270" y="19" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="12" font-weight="bold" fill="#e6edf3">C++</text>
+
+    <rect x="318" y="0" width="94" height="30" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
+    <circle cx="332" cy="15" r="3.5" fill="#2de2b0"/>
+    <text x="371" y="19" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="12" font-weight="bold" fill="#e6edf3">Python</text>
+  </g>
+
+  <!-- Row 2: Embedded Platforms -->
+  <text x="430" y="104" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#8b949e">Embedded Platforms</text>
+  <g transform="translate(174,114)">
+    <rect x="0" y="0" width="92" height="30" rx="6" fill="#0d1117" stroke="#0e8a8a" stroke-width="1.2"/>
+    <circle cx="14" cy="15" r="3.5" fill="#2de2b0"/>
+    <text x="52" y="19" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="12" font-weight="bold" fill="#e6edf3">STM32</text>
+
+    <rect x="104" y="0" width="92" height="30" rx="6" fill="#0d1117" stroke="#0e8a8a" stroke-width="1.2"/>
+    <circle cx="118" cy="15" r="3.5" fill="#2de2b0"/>
+    <text x="156" y="19" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="12" font-weight="bold" fill="#e6edf3">ESP32</text>
+
+    <rect x="208" y="0" width="182" height="30" rx="6" fill="#0d1117" stroke="#0e8a8a" stroke-width="1.2"/>
+    <circle cx="222" cy="15" r="3.5" fill="#2de2b0"/>
+    <text x="305" y="19" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="12" font-weight="bold" fill="#e6edf3">Raspberry Pi Pico</text>
+
+    <rect x="402" y="0" width="110" height="30" rx="6" fill="#0d1117" stroke="#0e8a8a" stroke-width="1.2"/>
+    <circle cx="416" cy="15" r="3.5" fill="#2de2b0"/>
+    <text x="463" y="19" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="12" font-weight="bold" fill="#e6edf3">Arduino</text>
+  </g>
+
+  <!-- Row 3: Tools -->
+  <text x="430" y="174" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#8b949e">Tools</text>
+  <g transform="translate(88,184)">
+    <rect x="0" y="0" width="108" height="30" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
+    <circle cx="14" cy="15" r="3.5" fill="#2de2b0"/>
+    <text x="60" y="19" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="12" font-weight="bold" fill="#e6edf3">FreeRTOS</text>
+
+    <rect x="120" y="0" width="96" height="30" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
+    <circle cx="134" cy="15" r="3.5" fill="#2de2b0"/>
+    <text x="174" y="19" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="12" font-weight="bold" fill="#e6edf3">MATLAB</text>
+
+    <rect x="228" y="0" width="106" height="30" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
+    <circle cx="242" cy="15" r="3.5" fill="#2de2b0"/>
+    <text x="287" y="19" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="12" font-weight="bold" fill="#e6edf3">Simulink</text>
+
+    <rect x="346" y="0" width="134" height="30" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
+    <circle cx="360" cy="15" r="3.5" fill="#2de2b0"/>
+    <text x="419" y="19" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="12" font-weight="bold" fill="#e6edf3">STM32CubeIDE</text>
+
+    <rect x="492" y="0" width="80" height="30" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
+    <circle cx="506" cy="15" r="3.5" fill="#2de2b0"/>
+    <text x="538" y="19" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="12" font-weight="bold" fill="#e6edf3">Git</text>
+
+    <rect x="584" y="0" width="100" height="30" rx="6" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
+    <circle cx="598" cy="15" r="3.5" fill="#2de2b0"/>
+    <text x="640" y="19" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="12" font-weight="bold" fill="#e6edf3">GitHub</text>
+  </g>
+</svg>
