@@ -166,3 +166,4 @@ A MOSFET-based DC–AC inverter, developed and simulated in TINA-TI, with the ou
 <img src="assets/footer.svg" alt="$ exit 0" width="100%"/>
 
 </div>
+#**The Chase Continues**
